@@ -1,0 +1,20 @@
+step,column,rule,rows_affected,before,after
+scope,id,select P by population,35026,35031,5
+Arabic,aliases,reviewed exact alias,5,"Al Qahirah,Al Qāhirah,CAI,Caire,Cairo,Ca…",القاهرة
+reject,"id,date",invalid or duplicate,0,5480,5480
+date,date,day first,5480,01-01-2023,2023-01-01 00:00:00
+split,hijri,day month year,5480,08-06-1444,"[np.int64(8), np.int64(6), np.int64(1444)]"
+clock,Fajr,strip zone suffix,5480,05:18 (EET),05:18
+UTC,Fajr,localize Africa/Cairo,5480,05:18,2023-01-01 03:18:00+00:00
+clock,Sunrise,strip zone suffix,5480,06:51 (EET),06:51
+UTC,Sunrise,localize Africa/Cairo,5480,06:51,2023-01-01 04:51:00+00:00
+clock,Dhuhr,strip zone suffix,5480,11:58 (EET),11:58
+UTC,Dhuhr,localize Africa/Cairo,5480,11:58,2023-01-01 09:58:00+00:00
+clock,Asr,strip zone suffix,5480,14:47 (EET),14:47
+UTC,Asr,localize Africa/Cairo,5480,14:47,2023-01-01 12:47:00+00:00
+clock,Sunset,strip zone suffix,5480,17:06 (EET),17:06
+UTC,Sunset,localize Africa/Cairo,5480,17:06,2023-01-01 15:06:00+00:00
+clock,Maghrib,strip zone suffix,5480,17:06 (EET),17:06
+UTC,Maghrib,localize Africa/Cairo,5480,17:06,2023-01-01 15:06:00+00:00
+clock,Isha,strip zone suffix,5480,18:29 (EET),18:29
+UTC,Isha,localize Africa/Cairo,5480,18:29,2023-01-01 16:29:00+00:00

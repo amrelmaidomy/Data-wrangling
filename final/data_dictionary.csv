@@ -1,0 +1,42 @@
+table,field,pandas_type,meaning
+calendar,id,int64,GeoNames populated place identifier
+calendar,api_file,object,Raw monthly JSON filename
+calendar,record,int64,Zero-based data array index
+calendar,date,datetime64[ns],Gregorian local day YYYY-MM-DD
+calendar,Fajr,object,Fajr local HH:MM
+calendar,Sunrise,object,Sunrise local HH:MM
+calendar,Dhuhr,object,Dhuhr local HH:MM
+calendar,Asr,object,Asr local HH:MM
+calendar,Sunset,object,Sunset local HH:MM
+calendar,Maghrib,object,Maghrib local HH:MM
+calendar,Isha,object,Isha local HH:MM
+calendar,hijri_day,int64,AlAdhan Hijri day
+calendar,hijri_month,int64,AlAdhan Hijri month
+calendar,hijri_year,int64,AlAdhan Hijri year
+calendar,city,object,GeoNames display name
+calendar,city_ar,object,Reviewed Arabic alias
+calendar,lat,float64,Latitude in decimal degrees
+calendar,lon,float64,Longitude in decimal degrees
+calendar,population,int64,GeoNames snapshot resident count
+calendar,zone,object,IANA time zone
+calendar,holiday,object,Nominal names separated by | or None
+calendar,rule,object,Holiday table type and one-based row or None
+calendar,is_holiday,bool,At least one nominal holiday
+calendar,weekday,object,English local weekday
+calendar,ramadan,bool,Hijri month equals nine
+calendar,daylight_min,int64,Sunset minus sunrise in minutes
+calendar,Fajr_utc,"datetime64[ns, UTC]",Fajr UTC instant
+calendar,Sunrise_utc,"datetime64[ns, UTC]",Sunrise UTC instant
+calendar,Dhuhr_utc,"datetime64[ns, UTC]",Dhuhr UTC instant
+calendar,Asr_utc,"datetime64[ns, UTC]",Asr UTC instant
+calendar,Sunset_utc,"datetime64[ns, UTC]",Sunset UTC instant
+calendar,Maghrib_utc,"datetime64[ns, UTC]",Maghrib UTC instant
+calendar,Isha_utc,"datetime64[ns, UTC]",Isha UTC instant
+prayers_long,id,int64,GeoNames populated place identifier
+prayers_long,date,datetime64[ns],Gregorian local day YYYY-MM-DD
+prayers_long,city,object,GeoNames display name
+prayers_long,api_file,object,Raw monthly JSON filename
+prayers_long,record,int64,Zero-based data array index
+prayers_long,local_time,object,Local prayer HH:MM
+prayers_long,utc_time,"datetime64[ns, UTC]",UTC prayer instant
+prayers_long,prayer,object,One of five daily prayers
