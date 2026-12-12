@@ -1,0 +1,8 @@
+هتلاقي دليل كل عضو في guides والتقسيمة في README.md. النسخة فيها أرقام جامعية، خلي المشاركة داخل التيم ومع الدكتور.
+افتح Study.html للمذاكرة من غير تثبيت أي حاجة.
+لتشغيل المشروع على ويندوز فك الضغط الأول وافتح RUN_WINDOWS.cmd
+أول مرة محتاج إنترنت لتثبيت المكتبات. بعد كده التشغيل من الملفات المحلية.
+لو عايز تعدل الكود افتح فولدر egypt_calendar بالكامل في VS Code.
+اختار Python من .venv ثم افتح notebooks/Egypt_Walkthrough.ipynb
+لو محتاج تشغيل الخلايا ثبّت إضافة Jupyter في VS Code ونفّذ من فولدر المشروع
+.\.venv\Scripts\python.exe -m pip install ipykernel

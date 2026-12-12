@@ -1,0 +1,10 @@
+pandas==2.2.3
+numpy==2.3.5
+requests==2.34.2
+beautifulsoup4==4.15.0
+matplotlib==3.10.8
+pyyaml==6.0.4
+lxml==6.2.1
+holidays==0.110
+python-dateutil==4.0.0
+tzdata==2026.6

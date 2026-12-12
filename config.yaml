@@ -1,0 +1,11 @@
+raw: data/raw
+years: [2023, 2024, 2025]
+cities: 5
+method: 5
+timeout: 35
+attempts: 4
+pause: 1.05
+threshold: 0.8
+geo: https://download.geonames.org/export/dump/EG.zip
+api: https://api.aladhan.com/v1/calendar
+wiki: https://en.wikipedia.org/wiki/Public_holidays_in_Egypt
